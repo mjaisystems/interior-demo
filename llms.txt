@@ -1,0 +1,29 @@
+# Studio Aarambh Interiors — Interior Designer in Ahmedabad (DEMO)
+
+> Fictional demo studio by MJ AI Systems. Studio Aarambh Interiors, Bodakdev, Ahmedabad designs full home interiors, modular kitchens, living rooms, bedrooms and wardrobes. Free site visit and written estimate. All prices indicative (demo).
+
+## Key facts
+- Location: 2nd Floor, Shivalik Plaza, Bodakdev, Ahmedabad, Gujarat 380054 (demo address)
+- Phone/WhatsApp: +91-99999-99999 (demo number)
+- Hours: Monday–Saturday, 10:00 AM – 7:30 PM
+- Areas served: Bodakdev, Satellite, Bopal, South Bopal, Prahlad Nagar, Thaltej, SG Highway, Vastrapur, Ambli, Shela, Gota, Ahmedabad
+- Rating: 4.9 from 212 reviews (demo)
+
+## Indicative prices
+- 2BHK full interior: ₹8–12 lakh (indicative, Ahmedabad 2026)
+- 3BHK full interior: ₹12–18 lakh
+- Modular kitchen: ₹2–4 lakh (laminate ₹1,750/sq ft se, acrylic ₹2,250/sq ft se)
+- Living room: ₹1.5–4 lakh
+- Bedroom + wardrobe: ₹1.8–4.5 lakh (sliding wardrobe ₹1,750/sq ft se)
+- Per sq ft carpet area: Essential ₹900, Premium ₹1,400, Luxury ₹2,200
+- Handover: full home 60–90 din (2BHK 60–75, 3BHK 75–90); modular-only kitchen/wardrobe 30–45 din
+
+## Pages
+- [Home](https://mjaisystems.github.io/interior-demo/): overview, budget calculator, before/after
+- [Services & Cost](https://mjaisystems.github.io/interior-demo/services.html): full price table
+- [Living Room](https://mjaisystems.github.io/interior-demo/living-room.html)
+- [Modular Kitchen](https://mjaisystems.github.io/interior-demo/modular-kitchen.html)
+- [Bedroom & Wardrobe](https://mjaisystems.github.io/interior-demo/bedroom-wardrobe.html)
+- [Portfolio](https://mjaisystems.github.io/interior-demo/portfolio.html)
+- [About](https://mjaisystems.github.io/interior-demo/about.html)
+- [Contact](https://mjaisystems.github.io/interior-demo/contact.html): free site visit booking
